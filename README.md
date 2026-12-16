@@ -3,6 +3,8 @@
 A compact Luau object pool for pivotable Roblox instances. It keeps pooled
 objects off-map and can clone a saved template when the pool is empty.
 
+Roblox Forum Page : https://devforum.roblox.com/t/open-source-poolclass-%E2%80%93-a-compact-instance-pool-for-roblox/4810440
+
 ## Install (Wally)
 
 Add this to `wally.toml`:
